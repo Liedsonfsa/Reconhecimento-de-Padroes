@@ -211,7 +211,7 @@ projeto/
 ### 1. Clonar o repositório
 
 ```bash
-git https://github.com/Liedsonfsa/Reconhecimento-de-Padroes.git
+git clone https://github.com/Liedsonfsa/Reconhecimento-de-Padroes.git
 ```
 
 ### 2. Acessar o diretório
